@@ -1,2 +1,1 @@
-# programming-asssignment
-about a medical input system
+MediTrack SL is a logical design (no source code) for a clinic medicine stock monitoring and alert system. Clinic staff enter each medicine's quantity, average daily use and expiry date. The system validates the input, calculates days of stock, assigns a status (OUT OF STOCK, CRITICAL, LOW, ADEQUATE), checks expiry, calculates a 30-day re-order quantity and prints alerts and a summary report.
